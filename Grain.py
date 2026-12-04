@@ -10,5 +10,5 @@ answer = input("Hello There! Would you like to see Grian's cat? ").strip().lower
 if answer == "yes":
   print(welcome())
 else:
-  print(f"fine alsomy name is jaden and im fat")
+  print(f"fine")
   sys.exit()
